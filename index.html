@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Amber & Rye — Neighborhood Café & Bakery</title>
+<meta name="description" content="Amber & Rye is a neighborhood café roasting our own beans and baking fresh every morning. Come sit a while." />
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300..900;1,9..144,300..900&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+<!-- NAV -->
+<header class="nav" id="nav">
+  <div class="nav-inner">
+    <a href="#top" class="nav-brand">Amber <span>&</span> Rye</a>
+    <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+    <nav class="nav-links" id="navLinks">
+      <a href="#about">Our Story</a>
+      <a href="#menu">Menu</a>
+      <a href="#gallery">Gallery</a>
+      <a href="#reviews">Reviews</a>
+      <a href="#visit">Visit</a>
+      <a href="#reserve" class="nav-cta">Reserve a Table</a>
+    </nav>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="top">
+  <div class="hero-steam" aria-hidden="true">
+    <span></span><span></span><span></span>
+  </div>
+  <div class="hero-inner">
+    <p class="eyebrow">Roasted in-house, every Tuesday · Est. 2019</p>
+    <h1>Slow mornings<br>taste better <em>here.</em></h1>
+    <p class="hero-sub">A neighborhood café on the corner where the light's good — fresh bread from 7am, beans roasted out back, and a table that's always got room for one more.</p>
+    <div class="hero-actions">
+      <a href="#reserve" class="btn btn-primary">Reserve a Table</a>
+      <a href="#menu" class="btn btn-ghost">See the Menu</a>
+    </div>
+  </div>
+  <div class="hero-cup" aria-hidden="true">
+    <svg viewBox="0 0 200 200" width="100%" height="100%">
+      <ellipse cx="100" cy="170" rx="70" ry="10" fill="#2E1F1420"/>
+      <path d="M40 60 L50 150 Q50 165 65 165 L135 165 Q150 165 150 150 L160 60 Z" fill="#FAF3E7" stroke="#2E1F14" stroke-width="3"/>
+      <ellipse cx="100" cy="60" rx="60" ry="14" fill="#C97A3D" stroke="#2E1F14" stroke-width="3"/>
+      <path d="M158 75 Q185 75 185 100 Q185 125 158 122" fill="none" stroke="#2E1F14" stroke-width="3"/>
+    </svg>
+  </div>
+  <a href="#about" class="scroll-cue" aria-hidden="true">↓</a>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="about-grid">
+    <div class="about-image">
+      <div class="about-image-frame">
+        <img src="assets/interior.jpg" alt="Warm interior of Amber & Rye café with wooden tables and hanging plants" loading="lazy">
+      </div>
+    </div>
+    <div class="about-copy">
+      <p class="eyebrow">Our Story</p>
+      <h2>Started with one oven and a stubborn idea</h2>
+      <p>Amber & Rye opened in 2019 in a space that used to be a bicycle repair shop — you can still see the old tile if you look under the counter. We bake every loaf from scratch, roast our own beans in small batches, and keep the tables close enough that strangers end up talking.</p>
+      <p>No two mornings look the same here, but they all start the same way: the ovens go on at 5am, and the first pour-over goes out at 7.</p>
+      <div class="about-stats">
+        <div><strong>7am</strong><span>Ovens open daily</span></div>
+        <div><strong>100%</strong><span>House-roasted beans</span></div>
+        <div><strong>2019</strong><span>Corner of 5th & Alder</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MENU -->
+<section class="menu" id="menu">
+  <div class="section-head">
+    <p class="eyebrow">On the Counter</p>
+    <h2>A menu worth lingering over</h2>
+  </div>
+
+  <div class="menu-tabs" role="tablist">
+    <button class="menu-tab active" data-cat="coffee" role="tab" aria-selected="true">Coffee</button>
+    <button class="menu-tab" data-cat="bakery" role="tab" aria-selected="false">Bakery</button>
+    <button class="menu-tab" data-cat="brunch" role="tab" aria-selected="false">Brunch</button>
+  </div>
+
+  <div class="menu-track" id="menuTrack">
+    <!-- Coffee -->
+    <div class="menu-card" data-cat="coffee">
+      <h3>House Pour-Over</h3>
+      <span class="price">$4.50</span>
+      <p>Rotating single-origin, brewed to order. Ask what's on today.</p>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <h3>Amber Latte</h3>
+      <span class="price">$5.25</span>
+      <p>Espresso, house-made brown butter syrup, steamed milk.</p>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <h3>Cold Brew Rye</h3>
+      <span class="price">$4.75</span>
+      <p>Steeped 18 hours, a little malty, served over one big cube.</p>
+    </div>
+    <div class="menu-card" data-cat="coffee">
+      <h3>Matcha, Oat</h3>
+      <span class="price">$5.00</span>
+      <p>Ceremonial grade, whisked to order, oat milk default.</p>
+    </div>
+    <!-- Bakery -->
+    <div class="menu-card" data-cat="bakery">
+      <h3>Morning Rye Loaf</h3>
+      <span class="price">$8.00</span>
+      <p>Our namesake — dense, dark-crusted, sold by 10am most days.</p>
+    </div>
+    <div class="menu-card" data-cat="bakery">
+      <h3>Brown Butter Croissant</h3>
+      <span class="price">$4.25</span>
+      <p>Laminated in-house, baked twice daily.</p>
+    </div>
+    <div class="menu-card" data-cat="bakery">
+      <h3>Fig & Honey Scone</h3>
+      <span class="price">$4.00</span>
+      <p>Local honey, dried mission figs, a little flaky salt on top.</p>
+    </div>
+    <!-- Brunch -->
+    <div class="menu-card" data-cat="brunch">
+      <h3>Amber Toast</h3>
+      <span class="price">$9.50</span>
+      <p>Rye sourdough, whipped ricotta, roasted grapes, chili honey.</p>
+    </div>
+    <div class="menu-card" data-cat="brunch">
+      <h3>The Corner Egg</h3>
+      <span class="price">$11.00</span>
+      <p>Two eggs any style, herb butter greens, toast of the day.</p>
+    </div>
+    <div class="menu-card" data-cat="brunch">
+      <h3>Sage & Squash Bowl</h3>
+      <span class="price">$12.50</span>
+      <p>Roasted squash, farro, sage brown butter, pepitas.</p>
+    </div>
+  </div>
+</section>
+
+<!-- GALLERY -->
+<section class="gallery" id="gallery">
+  <div class="section-head">
+    <p class="eyebrow">A Look Inside</p>
+    <h2>Where the regulars sit</h2>
+  </div>
+  <div class="gallery-grid">
+    <img src="assets/gallery-1.jpg" alt="Fresh pastries on the counter at Amber & Rye" loading="lazy">
+    <img src="assets/gallery-2.jpg" alt="Latte art being poured" loading="lazy">
+    <img src="assets/gallery-3.jpg" alt="Sunlit corner table with plants" loading="lazy">
+    <img src="assets/gallery-4.jpg" alt="Fresh rye bread loaves cooling on a rack" loading="lazy">
+    <img src="assets/gallery-5.jpg" alt="Barista roasting coffee beans" loading="lazy">
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="reviews" id="reviews">
+  <div class="section-head">
+    <p class="eyebrow">Word on the Street</p>
+    <h2>What the neighborhood says</h2>
+  </div>
+  <div class="reviews-track">
+    <blockquote>
+      <p>"The rye loaf sells out by 9am for a reason. I've started ordering ahead."</p>
+      <cite>— Priya M., regular since 2020</cite>
+    </blockquote>
+    <blockquote>
+      <p>"Best pour-over in the neighborhood, and the staff actually remember your order."</p>
+      <cite>— Daniel K.</cite>
+    </blockquote>
+    <blockquote>
+      <p>"I've had three work meetings here this month. Nobody's complained yet."</p>
+      <cite>— Aisha R.</cite>
+    </blockquote>
+    <blockquote>
+      <p>"Brought my parents for brunch — my dad asked for the scone recipe. They said no."</p>
+      <cite>— Marcus T.</cite>
+    </blockquote>
+  </div>
+</section>
+
+<!-- VISIT / HOURS / MAP -->
+<section class="visit" id="visit">
+  <div class="visit-grid">
+    <div class="visit-info">
+      <p class="eyebrow">Find Us</p>
+      <h2>Corner of 5th & Alder</h2>
+      <ul class="hours">
+        <li><span>Mon – Fri</span><span>7:00am – 4:00pm</span></li>
+        <li><span>Saturday</span><span>7:30am – 5:00pm</span></li>
+        <li><span>Sunday</span><span>8:00am – 3:00pm</span></li>
+      </ul>
+      <p class="visit-address">128 Alder Street, Riverside District<br>(415) 555-0192</p>
+      <div class="visit-social">
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="Facebook">Facebook</a>
+      </div>
+    </div>
+    <div class="visit-map">
+      <iframe
+        title="Amber & Rye location map"
+        src="https://www.google.com/maps?q=San+Francisco&output=embed"
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- RESERVE / CONTACT -->
+<section class="reserve" id="reserve">
+  <div class="reserve-inner">
+    <p class="eyebrow">Save a Seat</p>
+    <h2>Reserve a table</h2>
+    <p class="reserve-sub">For parties of 6 or more, or if you just want to make sure your favorite corner is free.</p>
+    <form id="reserveForm" class="reserve-form" novalidate>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="name">Name</label>
+          <input type="text" id="name" name="name" required>
+        </div>
+        <div class="form-field">
+          <label for="email">Email</label>
+          <input type="email" id="email" name="email" required>
+        </div>
+      </div>
+      <div class="form-row">
+        <div class="form-field">
+          <label for="date">Date</label>
+          <input type="date" id="date" name="date" required>
+        </div>
+        <div class="form-field">
+          <label for="time">Time</label>
+          <input type="time" id="time" name="time" required>
+        </div>
+        <div class="form-field form-field-small">
+          <label for="party">Guests</label>
+          <input type="number" id="party" name="party" min="1" max="20" value="2" required>
+        </div>
+      </div>
+      <div class="form-field">
+        <label for="notes">Notes (optional)</label>
+        <textarea id="notes" name="notes" rows="3" placeholder="Allergies, occasion, seating preference..."></textarea>
+      </div>
+      <button type="submit" class="btn btn-primary btn-wide">Request Reservation</button>
+      <p class="form-status" id="formStatus" role="status" aria-live="polite"></p>
+    </form>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="footer-inner">
+    <span class="nav-brand">Amber <span>&</span> Rye</span>
+    <p>© 2026 Amber & Rye Café. Built with care on the corner of 5th & Alder.</p>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
